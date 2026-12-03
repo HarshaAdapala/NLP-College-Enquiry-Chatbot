@@ -1,0 +1,275 @@
+{
+  "_note": "Sample data. The first six programs (MBA, BBA, BCS, MCS, B.Com, M.Com) come from the original project. Everything else (other programs, hostel, mess, fests, timings) is made up for demonstration. Replace it with your university's real details.",
+  "college": {
+    "name": "Modern University",
+    "website": "www.modernuniversity.edu",
+    "address": "Modern University, Main Campus",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=Modern+University+Main+Campus",
+    "question_papers_url": "www.modernuniversity.edu/question-papers"
+  },
+  "featured": ["cse", "ece", "mech", "mba", "bca", "bcom"],
+  "schools": [
+    {"name": "School of Engineering", "courses": ["cse", "it", "aids", "ece", "eee", "mech", "civil"]},
+    {"name": "School of Management", "courses": ["bba", "mba"]},
+    {"name": "School of Computing", "courses": ["bcs", "mcs", "bca", "mca"]},
+    {"name": "School of Commerce", "courses": ["bcom", "mcom"]},
+    {"name": "Pharmacy and Law", "courses": ["bpharm", "llb"]}
+  ],
+  "courses": {
+    "cse": {
+      "code": "B.Tech CSE", "name": "Computer Science and Engineering",
+      "admission": "Admission is through the state CET or JEE Main score, followed by counselling. CSE has the highest cut-off in the university.",
+      "fees": {"Annual fee": "₹1.5 lakh"},
+      "placements": "Last year 92% of CSE students were placed. Recruiters include Google, Microsoft, Amazon, Infosys, TCS and several start-ups.",
+      "timings": {"Lectures": "9 AM to 4:30 PM", "Labs": "2 PM to 4:30 PM on lab days"},
+      "timing_note": ""
+    },
+    "it": {
+      "code": "B.Tech IT", "name": "Information Technology",
+      "admission": "Admission is through the state CET or JEE Main score, followed by counselling.",
+      "fees": {"Annual fee": "₹1.4 lakh"},
+      "placements": "Last year 88% of IT students were placed, mostly in software services and product companies.",
+      "timings": {"Lectures": "9 AM to 4:30 PM", "Labs": "2 PM to 4:30 PM on lab days"},
+      "timing_note": ""
+    },
+    "aids": {
+      "code": "B.Tech AI & DS", "name": "Artificial Intelligence and Data Science",
+      "admission": "Admission is through the state CET or JEE Main score, followed by counselling. Mathematics in 12th is required.",
+      "fees": {"Annual fee": "₹1.5 lakh"},
+      "placements": "This is a newer program. Students are placed as data analysts, ML engineers and software engineers, with internships from the second year.",
+      "timings": {"Lectures": "9 AM to 4:30 PM", "Labs": "2 PM to 4:30 PM on lab days"},
+      "timing_note": ""
+    },
+    "ece": {
+      "code": "B.Tech ECE", "name": "Electronics and Communication Engineering",
+      "admission": "Admission is through the state CET or JEE Main score, followed by counselling.",
+      "fees": {"Annual fee": "₹1.3 lakh"},
+      "placements": "Last year 85% of ECE students were placed in electronics, telecom and software companies.",
+      "timings": {"Lectures": "9 AM to 4:30 PM", "Labs": "2 PM to 4:30 PM on lab days"},
+      "timing_note": ""
+    },
+    "eee": {
+      "code": "B.Tech EEE", "name": "Electrical and Electronics Engineering",
+      "admission": "Admission is through the state CET or JEE Main score, followed by counselling.",
+      "fees": {"Annual fee": "₹1.2 lakh"},
+      "placements": "Last year 78% of EEE students were placed in power, automation and manufacturing companies.",
+      "timings": {"Lectures": "9 AM to 4:30 PM", "Labs": "2 PM to 4:30 PM on lab days"},
+      "timing_note": ""
+    },
+    "mech": {
+      "code": "B.Tech Mechanical", "name": "Mechanical Engineering",
+      "admission": "Admission is through the state CET or JEE Main score, followed by counselling.",
+      "fees": {"Annual fee": "₹1.1 lakh"},
+      "placements": "Last year 75% of Mechanical students were placed in automobile, manufacturing and design companies.",
+      "timings": {"Lectures": "9 AM to 4:30 PM", "Workshop": "2 PM to 4:30 PM on workshop days"},
+      "timing_note": ""
+    },
+    "civil": {
+      "code": "B.Tech Civil", "name": "Civil Engineering",
+      "admission": "Admission is through the state CET or JEE Main score, followed by counselling.",
+      "fees": {"Annual fee": "₹1 lakh"},
+      "placements": "Last year 70% of Civil students were placed in construction, infrastructure and consulting firms.",
+      "timings": {"Lectures": "9 AM to 4:30 PM", "Survey and design labs": "2 PM to 4:30 PM on lab days"},
+      "timing_note": ""
+    },
+    "mba": {
+      "code": "MBA", "name": "Master of Business Administration",
+      "admission": "Admission is through the marks scored in CAT.",
+      "fees": {"Annual fee": "₹2.5 lakh"},
+      "placements": "Our recruiters include Google, Amazon, IBM, Apple, Infosys, Capgemini and Fiserv.",
+      "timings": {"Lectures": "8 AM to 12 PM"},
+      "timing_note": "External admissions are not allowed."
+    },
+    "bba": {
+      "code": "BBA", "name": "Bachelor of Business Administration",
+      "admission": "Admission is through a merit list based on 12th marks.",
+      "fees": {"Annual fee": "₹40,000"},
+      "placements": "BBA placements have always been good. Many management firms recruit our students every year.",
+      "timings": {"Lectures": "10 AM to 1 PM"},
+      "timing_note": ""
+    },
+    "bcs": {
+      "code": "BCS", "name": "Bachelor of Computer Science",
+      "admission": "Admission is on the basis of the entrance exam conducted by the university.",
+      "fees": {"Annual fee": "₹35,000"},
+      "placements": "Last year 30 out of 55 students were placed in big MNCs.",
+      "timings": {"Lectures": "8 AM to 12 PM", "Practicals": "12:30 PM to 3:30 PM"},
+      "timing_note": ""
+    },
+    "mcs": {
+      "code": "MCS", "name": "Master of Computer Science",
+      "admission": "Admission is on the basis of 50% marks of BCS and 50% marks of the entrance exam.",
+      "fees": {"Annual fee": "₹55,000"},
+      "placements": "We have the best placements in the IT sector. Last year 95% of students were placed. Recruiters include Google, Amazon, IBM, Apple, Infosys, Capgemini, Fiserv and many well-known start-ups.",
+      "timings": {"Lectures": "12 PM to 4 PM", "Practicals": "10 AM to 12 PM, every alternate day"},
+      "timing_note": ""
+    },
+    "bca": {
+      "code": "BCA", "name": "Bachelor of Computer Applications",
+      "admission": "Admission is through a merit list based on 12th marks. Mathematics or computer science in 12th is preferred.",
+      "fees": {"Annual fee": "₹45,000"},
+      "placements": "Last year 80% of BCA students were placed in software support, testing and web development roles.",
+      "timings": {"Lectures": "8 AM to 1 PM", "Practicals": "1:30 PM to 3:30 PM"},
+      "timing_note": ""
+    },
+    "mca": {
+      "code": "MCA", "name": "Master of Computer Applications",
+      "admission": "Admission is on the basis of 50% marks of the MCA entrance exam and 50% marks of the bachelor's degree.",
+      "fees": {"Annual fee": "₹70,000"},
+      "placements": "Last year 90% of MCA students were placed. Recruiters include Infosys, Wipro, Cognizant and Capgemini.",
+      "timings": {"Lectures": "10 AM to 3 PM"},
+      "timing_note": ""
+    },
+    "bcom": {
+      "code": "B.Com", "name": "Bachelor of Commerce",
+      "admission": "Admission is on the basis of the merit list of the 12th result.",
+      "fees": {"Annual fee": "₹20,000"},
+      "placements": "We have a very good record of placing B.Com students. Every year at least 80% of students get placed.",
+      "timings": {"Lectures": "11 AM to 2 PM"},
+      "timing_note": ""
+    },
+    "mcom": {
+      "code": "M.Com", "name": "Master of Commerce",
+      "admission": "Admission is on the basis of 50% marks of B.Com and 50% marks of the entrance exam.",
+      "fees": {"Annual fee": "₹35,000"},
+      "placements": "We have a very good record of placing M.Com students. Every year at least 90% of students get placed in banking, finance and corporate roles.",
+      "timings": {"Lectures": "9 AM to 12 PM"},
+      "timing_note": "External admissions are also allowed if you are doing a job."
+    },
+    "bpharm": {
+      "code": "B.Pharm", "name": "Bachelor of Pharmacy",
+      "admission": "Admission is based on 12th marks (PCB or PCM) and the state pharmacy entrance exam.",
+      "fees": {"Annual fee": "₹1.1 lakh"},
+      "placements": "Last year 75% of B.Pharm students were placed in pharmaceutical companies, hospitals and research labs.",
+      "timings": {"Lectures": "9 AM to 1 PM", "Pharmacy labs": "1:30 PM to 4 PM"},
+      "timing_note": ""
+    },
+    "llb": {
+      "code": "LLB", "name": "Bachelor of Laws",
+      "admission": "Admission is through the university law entrance exam, followed by an interview.",
+      "fees": {"Annual fee": "₹55,000"},
+      "placements": "Graduates join law firms, corporate legal teams and the judiciary preparation program. The moot court society helps with internships.",
+      "timings": {"Lectures": "9 AM to 3 PM"},
+      "timing_note": ""
+    }
+  },
+  "general_timings": {
+    "heading": "Class timings",
+    "rows": [
+      ["Days", "Monday to Saturday"],
+      ["Engineering (B.Tech)", "9 AM to 4:30 PM"],
+      ["Management and commerce", "8 AM to 2 PM"],
+      ["Computing (BCS, MCS, BCA, MCA)", "8 AM to 4 PM"],
+      ["Pharmacy and law", "9 AM to 4 PM"]
+    ],
+    "text": "Exact timings depend on the program. Ask with a course name, for example \"Timings for MBA\".",
+    "quick_replies": ["Timings for B.Tech CSE", "Timings for MBA", "Hostel timings", "Mess timings"]
+  },
+  "cards": {
+    "list_courses": {
+      "heading": "Programs offered",
+      "text": "Ask about any program by name, for example \"Fees for CSE\" or \"Placements for BBA\".",
+      "quick_replies": ["Fees for B.Tech CSE", "Admission for MBA", "Hostel facilities", "Which fests happen?"]
+    },
+    "hostel_info": {
+      "title": "Hostel",
+      "heading": "Rooms and fees per year",
+      "rows": [
+        ["Triple sharing", "₹60,000"],
+        ["Double sharing", "₹85,000"],
+        ["Single room", "₹1.2 lakh"],
+        ["Mess charges", "₹36,000, billed monthly"]
+      ],
+      "text": "Separate hostels for boys and girls. Rooms have Wi-Fi, a study table and a cupboard. Laundry, a gym, 24-hour power backup, drinking water, a medical room and CCTV are available, with a warden on every floor. Apply to the hostel office after your admission is confirmed.",
+      "quick_replies": ["Hostel timings", "Mess timings", "Which fests happen?", "Class timings"]
+    },
+    "hostel_timings": {
+      "title": "Hostel",
+      "heading": "Timings and rules",
+      "rows": [
+        ["Boys' hostel in-time", "10:00 PM"],
+        ["Girls' hostel in-time", "9:00 PM"],
+        ["Weekends and holidays", "Extended by one hour"],
+        ["Visitors", "Sundays, 10 AM to 5 PM"],
+        ["Main gate", "Open 24 hours, ID card required"]
+      ],
+      "text": "Late entry needs the warden's permission. Parents and guardians need a visitor pass from the hostel office.",
+      "quick_replies": ["Hostel facilities", "Mess timings", "Class timings"]
+    },
+    "mess_timings": {
+      "title": "Mess",
+      "heading": "Meal timings",
+      "rows": [
+        ["Breakfast", "7:30 AM to 9:00 AM"],
+        ["Lunch", "12:30 PM to 2:30 PM"],
+        ["Evening snacks", "4:45 PM to 5:45 PM"],
+        ["Dinner", "7:30 PM to 9:30 PM"],
+        ["Sunday brunch", "9:30 AM to 12:00 PM"]
+      ],
+      "text": "Veg and non-veg counters are available. The weekly menu is on the mess notice board.",
+      "quick_replies": ["Hostel timings", "Hostel facilities", "Class timings"]
+    },
+    "events": {
+      "title": "Modern University",
+      "heading": "Fests and events every year",
+      "layout": "list",
+      "rows": [
+        ["Technova, February", "Technical fest with a hackathon, robotics and coding contests."],
+        ["Utsav, March", "Cultural fest with music, dance, drama and a fashion show."],
+        ["Kreeda, January", "Inter-department sports meet and annual athletics."],
+        ["Bizcon, November", "Management and commerce fest with case competitions and a stock market simulation."],
+        ["Aarohan, August", "Welcome week for new students."],
+        ["Annual Day, April", "Awards and student performances."]
+      ],
+      "text": "Departments also run their own workshops and seminars through the year.",
+      "quick_replies": ["Hostel facilities", "Mess timings", "Class timings"]
+    }
+  },
+  "responses": {
+    "greet": [
+      "Hello! I'm Jack. Ask me about programs, admission, fees, placements, hostel, mess, fests or timings.",
+      "Hi there. What would you like to know about the university?",
+      "Hey! How can I help you today?"
+    ],
+    "goodbye": [
+      "Goodbye, and good luck with your admission.",
+      "Bye. Come back anytime you have a question.",
+      "Have a good day ahead."
+    ],
+    "affirm": [
+      "Great. Anything else you'd like to know?",
+      "Got it. Ask me anything else about the university."
+    ],
+    "health": [
+      "I'm doing well, thanks for asking. How can I help you?",
+      "All good here. What would you like to know about the university?"
+    ],
+    "intro": [
+      "I'm Jack, a chatbot that answers questions about the university: programs, admission, fees, placements, hostel, mess, fests and timings."
+    ],
+    "help": [
+      "I can help with the programs offered, admission, fees, placements, class timings, hostel facilities and timings, mess timings, fests, entrance exams and previous question papers. Just ask."
+    ],
+    "entrance_exam": [
+      "Entrance exam dates will be announced on the university website. Please keep checking {website}."
+    ],
+    "question_paper_entrance": [
+      "Previous year question papers are available at {question_papers_url}."
+    ],
+    "calculate_distance": [
+      "Our campus is at {address}. Open the map link to get directions from your location: {map_url}"
+    ],
+    "abusive": [
+      "I'd like to keep this polite. I'm happy to help with university questions whenever you're ready."
+    ],
+    "out_of_scope": [
+      "I can only help with questions about the university: programs, admission, fees, placements, hostel, mess, fests and timings."
+    ],
+    "fallback": [
+      "I didn't understand that. You can ask about programs, admission, fees, hostel, mess timings, fests or class timings."
+    ],
+    "ask_stream": [
+      "Which program are you asking about?"
+    ]
+  }
+}

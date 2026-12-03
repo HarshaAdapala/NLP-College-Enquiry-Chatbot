@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jack, university help desk</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FF2D4B'/%3E%3Ctext x='16' y='23' font-size='21' font-weight='700' text-anchor='middle' fill='%2308090B'%3EJ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="rail" aria-label="Topics and programs">
+      <div class="brand">
+        <h1 id="college-name">Modern University</h1>
+        <p>Help desk</p>
+      </div>
+
+      <section class="topics">
+        <h2>Ask about</h2>
+        <ul id="topics" class="topic-list">
+          <li><button type="button" data-ask="Show all programs">Programs offered</button></li>
+          <li><button type="button" data-ask="How do I get admission?">Admission</button></li>
+          <li><button type="button" data-ask="What are the fees?">Fees</button></li>
+          <li><button type="button" data-ask="How are the placements?">Placements</button></li>
+          <li><button type="button" data-ask="What are the class timings?">Class timings</button></li>
+          <li><button type="button" data-ask="Tell me about the hostel">Hostel</button></li>
+          <li><button type="button" data-ask="What are the hostel timings?">Hostel timings</button></li>
+          <li><button type="button" data-ask="What are the mess timings?">Mess timings</button></li>
+          <li><button type="button" data-ask="Which fests happen?">Fests and events</button></li>
+        </ul>
+      </section>
+
+      <section class="programs">
+        <h2>Pick a program</h2>
+        <div id="courses" class="school-list"></div>
+      </section>
+    </aside>
+
+    <main class="chat">
+      <header class="chat-head">
+        <span class="avatar" aria-hidden="true">J</span>
+        <div>
+          <h2>Jack</h2>
+          <p><span class="dot" aria-hidden="true"></span>Answers instantly</p>
+        </div>
+        <span id="ctx" class="ctx" hidden></span>
+        <button type="button" id="reset" class="ghost">New chat</button>
+      </header>
+
+      <div id="log" class="log" role="log" aria-live="polite" aria-label="Conversation"></div>
+
+      <form id="composer" class="composer" autocomplete="off">
+        <label for="input" class="sr-only">Your message</label>
+        <input id="input" type="text" maxlength="500" placeholder="Ask about fees, hostel, mess timings, fests..." required>
+        <button type="submit" class="send">Send</button>
+      </form>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

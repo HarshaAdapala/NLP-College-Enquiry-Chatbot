@@ -1,0 +1,5702 @@
+[
+ {
+  "text": "are you mad",
+  "intent": "abusive"
+ },
+ {
+  "text": "asshole",
+  "intent": "abusive"
+ },
+ {
+  "text": "dumb bot",
+  "intent": "abusive"
+ },
+ {
+  "text": "fuck off",
+  "intent": "abusive"
+ },
+ {
+  "text": "get lost",
+  "intent": "abusive"
+ },
+ {
+  "text": "go away you fool",
+  "intent": "abusive"
+ },
+ {
+  "text": "go to hell",
+  "intent": "abusive"
+ },
+ {
+  "text": "i hate you",
+  "intent": "abusive"
+ },
+ {
+  "text": "idiot",
+  "intent": "abusive"
+ },
+ {
+  "text": "shut up",
+  "intent": "abusive"
+ },
+ {
+  "text": "stupid bot",
+  "intent": "abusive"
+ },
+ {
+  "text": "this bot is garbage",
+  "intent": "abusive"
+ },
+ {
+  "text": "what a useless bot",
+  "intent": "abusive"
+ },
+ {
+  "text": "worthless bot",
+  "intent": "abusive"
+ },
+ {
+  "text": "you are dumb",
+  "intent": "abusive"
+ },
+ {
+  "text": "you are stupid",
+  "intent": "abusive"
+ },
+ {
+  "text": "you are the worst",
+  "intent": "abusive"
+ },
+ {
+  "text": "you are useless",
+  "intent": "abusive"
+ },
+ {
+  "text": "you suck",
+  "intent": "abusive"
+ },
+ {
+  "text": "you're an idiot",
+  "intent": "abusive"
+ },
+ {
+  "text": "alright",
+  "intent": "affirm"
+ },
+ {
+  "text": "awesome",
+  "intent": "affirm"
+ },
+ {
+  "text": "cool",
+  "intent": "affirm"
+ },
+ {
+  "text": "fine",
+  "intent": "affirm"
+ },
+ {
+  "text": "good",
+  "intent": "affirm"
+ },
+ {
+  "text": "got it",
+  "intent": "affirm"
+ },
+ {
+  "text": "great",
+  "intent": "affirm"
+ },
+ {
+  "text": "i see",
+  "intent": "affirm"
+ },
+ {
+  "text": "indeed",
+  "intent": "affirm"
+ },
+ {
+  "text": "makes sense",
+  "intent": "affirm"
+ },
+ {
+  "text": "nice",
+  "intent": "affirm"
+ },
+ {
+  "text": "ok",
+  "intent": "affirm"
+ },
+ {
+  "text": "okay",
+  "intent": "affirm"
+ },
+ {
+  "text": "okay fine",
+  "intent": "affirm"
+ },
+ {
+  "text": "okay thanks",
+  "intent": "affirm"
+ },
+ {
+  "text": "perfect",
+  "intent": "affirm"
+ },
+ {
+  "text": "right",
+  "intent": "affirm"
+ },
+ {
+  "text": "sounds good",
+  "intent": "affirm"
+ },
+ {
+  "text": "sure",
+  "intent": "affirm"
+ },
+ {
+  "text": "thank you",
+  "intent": "affirm"
+ },
+ {
+  "text": "thanks",
+  "intent": "affirm"
+ },
+ {
+  "text": "thanks a lot",
+  "intent": "affirm"
+ },
+ {
+  "text": "that's nice",
+  "intent": "affirm"
+ },
+ {
+  "text": "that's right",
+  "intent": "affirm"
+ },
+ {
+  "text": "understood",
+  "intent": "affirm"
+ },
+ {
+  "text": "yeah",
+  "intent": "affirm"
+ },
+ {
+  "text": "yep",
+  "intent": "affirm"
+ },
+ {
+  "text": "yes",
+  "intent": "affirm"
+ },
+ {
+  "text": "college address",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "distance from Mumbai to college",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "distance from Pune to college",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "distance from the railway station to college",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "give me the directions to the clolege",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "give me the directions to the college",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "how do I reach the college from Pune",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "how do I reach the college from the bus stand",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "how do I reach the college from the metro station",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "how do I rech the college from the bus stand",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "how far is the campus",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "how far is the college from Bangalore",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "how far is the college from my home",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "how far is the college from the metro station",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "how to reach the college",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "how to reeach the college",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "is the college near Hyderabad",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "is the college near my home",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "is the college near the railway station",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "location of the college",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "show me the collee on the map",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "show me the college on the map",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "tell me the distance from my home to college?",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "what is the address of the college",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "what is the distance from my home to college?",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "where is the college located",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "where is the colllege located",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "where is your campus",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "which bus goes to the college from Nagpur",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "which bus goes to the college from the airport",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "which bus goes to the college from the city centre",
+  "intent": "calculate_distance"
+ },
+ {
+  "text": "AIDS class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "BCOM timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "BCS class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "LLB timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "MCA class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "MCOM class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "MCOM timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "aids class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external addmissions allowed in electrical and electronics engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in BCOM",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in BTECH IT",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in CIVIL",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in bcom",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in btech eee",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in civil engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in electrical and electronics engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in information technology",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in mcs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in mech",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in mechanical",
+  "intent": "college_timings"
+ },
+ {
+  "text": "are external admissions allowed in msc computer science",
+  "intent": "college_timings"
+ },
+ {
+  "text": "bachelor of commerce timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "bsc comp sci class scedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "bsc comp sci class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "btech civil class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "btech mechanical class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do BBA allong with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do BBA along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do BCA along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do MBA along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do MCA along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do bachelor of business administration alogn with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do bachelor of business administration along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do bachelor of computer applications along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do master of business administration allong with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do master of business administration along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do master of commerce along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do master of computer applications along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do mcom along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do msc comp science along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "can I do msc cs along with a job",
+  "intent": "college_timings"
+ },
+ {
+  "text": "civil engineering class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "civil engineering clss schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "class timings enti",
+  "intent": "college_timings"
+ },
+ {
+  "text": "class timings for all courses",
+  "intent": "college_timings"
+ },
+ {
+  "text": "class timings please",
+  "intent": "college_timings"
+ },
+ {
+  "text": "classes eppudu start avutayi",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college tiimngs for MCA",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college time kitne baje hai",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings enti",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for BPHARM",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for MCA",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for bachelor of commerce",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for bcom",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for bpharm",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for btech civil",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for btech ece",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for civil engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for eee",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for electrical and electronics engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for electronics and communication engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timings for mca",
+  "intent": "college_timings"
+ },
+ {
+  "text": "college timinsg for electronics and communication engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "electronics and communication timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "electronics communication timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "how long is each lecture",
+  "intent": "college_timings"
+ },
+ {
+  "text": "how many lectures are there in a day",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lab timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture tiimngs for bachelor of commerce",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for MBA",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for bachelor of commerce",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for bcom",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for btech mech",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for law",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for llb",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for master of commerce",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for mba",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for mcom",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for mechanical",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for msc computer science",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecture timings for msc cs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lecturre timings for msc computer science",
+  "intent": "college_timings"
+ },
+ {
+  "text": "llb timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "lunch break timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "master of business administration timinggs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "master of business administration timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "master of commerce class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "master of commerce timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "master of commerce timnigs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "mba timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "mca class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "mech class schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "mech timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "mechanical timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the tiings of mech",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of LLB",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of bachelor of computer applications",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of bca",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of btech civil",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of btech mech",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of civil engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of llb",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of master of business administration",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of master of commerce",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of mba",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of mcom",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timings of mech",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timinsg of bachelor of computer applications",
+  "intent": "college_timings"
+ },
+ {
+  "text": "tell me the timinsg of master of business administration",
+  "intent": "college_timings"
+ },
+ {
+  "text": "timings of college?",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the class timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the college timing of bsc comp sci",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the college timings",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the tiimngs of bachelor of business administration",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timinggs of mcom",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of BPHARM",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of ECE",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of MBA",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of bachelor of business administration",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of bachelor of commerce",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of bba",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of bcom",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of bcs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of bpharm",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of electronics and communication engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of master of business administration",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of mba",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of mcom",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of mcs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of msc comp sci",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what are the timings of msc cs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what is the daily schedule",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what is the schedule of classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what is the timing of msc comp sci",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what is tiimng of bcs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what is timing of bcs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what is timing of mcs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do LLB lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do bachelor of business administration lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do bba lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do btech ai & ds lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do btech ai ds lecturees end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do btech ai ds lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do btech civil lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do btech it lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do btech mech lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do civil lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do civil leectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do classes start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do information technology lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do law lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time do mech lectures end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does BBA start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does BCA start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does CIVIL start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does bachelor of laws start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does bba start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does bca start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does btech ai ds start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does btech aids start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does btech civil start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does btech civil sttart",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does college start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does law start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does mcs start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "what time does msc comp science start",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the MCA classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the MCOM classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the MCOM classs",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the bcs classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the bsc cs clases",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the bsc cs classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the btech cse classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the btech eee classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the computer science and engineering clasess",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the computer science and engineering classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the electrical and electronics engineering classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the electronics and communication classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the electronics and communication engineering classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the electronics and communication engineering clsses",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the mca classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when are the mcom classes",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals sart for master of business administration",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for BCA",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for BCOM",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for MBA",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for bachelor of computer applications",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for bachelor of pharmacy",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for bcom",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for bpharm",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for btech it",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for computer science and engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for computer science engineering",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for information technology",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when do practicals start for master of business administration",
+  "intent": "college_timings"
+ },
+ {
+  "text": "when does college end",
+  "intent": "college_timings"
+ },
+ {
+  "text": "date of BCOM entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of MBA entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of MCOM entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of bcom entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of bpharm entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of computer science engineering entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of cse entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of cse etrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of ece entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of electronics and communication entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of mba entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of mcom entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "date of pharmacy entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "entrance exam date",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "entrance exam details",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "entrance exam schedule",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "entrance test registration",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "enttrance exam date",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "is there an entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "last date to register for the entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "last date to reister for the entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "tell me about the entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "what is the date of the entrance test",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when are entrance exams conducted",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when do I have to appear for the entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the enrtance test for mechanical engineering",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entance test for artificial intelligence and data science",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrace test for MCOM",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance exam",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance exam of mba",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance exam of mca",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance exam of msc comp sci",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance exam?",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for EEE",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for MBA",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for MCOM",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for ai ds",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for artificial intelligence and data science",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for eee",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for electronics and communication",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for electronics and communication engineering",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for mba",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for mcom",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for mech",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrance test for mechanical engineering",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrnce test for electronics and communication",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when is the entrrance test for MBA",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "when will the entrance exam be held",
+  "intent": "entrance_exam"
+ },
+ {
+  "text": "annual day date",
+  "intent": "events"
+ },
+ {
+  "text": "any competitions during the year",
+  "intent": "events"
+ },
+ {
+  "text": "any workshops or seminars",
+  "intent": "events"
+ },
+ {
+  "text": "are there any fests",
+  "intent": "events"
+ },
+ {
+  "text": "are there any technical fests",
+  "intent": "events"
+ },
+ {
+  "text": "are three any fests",
+  "intent": "events"
+ },
+ {
+  "text": "co curricular activities",
+  "intent": "events"
+ },
+ {
+  "text": "college lo events em untayi",
+  "intent": "events"
+ },
+ {
+  "text": "cultural fest details",
+  "intent": "events"
+ },
+ {
+  "text": "cultural programs in the university",
+  "intent": "events"
+ },
+ {
+  "text": "cultural prorgams in the university",
+  "intent": "events"
+ },
+ {
+  "text": "do students take part in cultural programs",
+  "intent": "events"
+ },
+ {
+  "text": "do you have a college fest",
+  "intent": "events"
+ },
+ {
+  "text": "do you organise cultural activities",
+  "intent": "events"
+ },
+ {
+  "text": "em fests jaruguthayi",
+  "intent": "events"
+ },
+ {
+  "text": "evennts in college",
+  "intent": "events"
+ },
+ {
+  "text": "events in college",
+  "intent": "events"
+ },
+ {
+  "text": "extra curricular activities in the college",
+  "intent": "events"
+ },
+ {
+  "text": "fest names",
+  "intent": "events"
+ },
+ {
+  "text": "festivals in university",
+  "intent": "events"
+ },
+ {
+  "text": "festivals in universty",
+  "intent": "events"
+ },
+ {
+  "text": "fests enti",
+  "intent": "events"
+ },
+ {
+  "text": "is there a hackathon",
+  "intent": "events"
+ },
+ {
+  "text": "is there a sports day",
+  "intent": "events"
+ },
+ {
+  "text": "is there an annual day",
+  "intent": "events"
+ },
+ {
+  "text": "list of college fests",
+  "intent": "events"
+ },
+ {
+  "text": "sports and extra curricuar activities",
+  "intent": "events"
+ },
+ {
+  "text": "sports and extra curricular activities",
+  "intent": "events"
+ },
+ {
+  "text": "techfest dates",
+  "intent": "events"
+ },
+ {
+  "text": "tell me about activities other than studies",
+  "intent": "events"
+ },
+ {
+  "text": "tell me about college events",
+  "intent": "events"
+ },
+ {
+  "text": "tell me about the annual fest",
+  "intent": "events"
+ },
+ {
+  "text": "what about clubs and societies",
+  "intent": "events"
+ },
+ {
+  "text": "what are the co curricular activities ?",
+  "intent": "events"
+ },
+ {
+  "text": "what are the co curricular activvities ?",
+  "intent": "events"
+ },
+ {
+  "text": "what are the events in college",
+  "intent": "events"
+ },
+ {
+  "text": "what are the events in coollege",
+  "intent": "events"
+ },
+ {
+  "text": "what co-curricular activities are there",
+  "intent": "events"
+ },
+ {
+  "text": "what events do you have in college",
+  "intent": "events"
+ },
+ {
+  "text": "what events happen every year",
+  "intent": "events"
+ },
+ {
+  "text": "what events happen eveyr year",
+  "intent": "events"
+ },
+ {
+  "text": "what fests do you have",
+  "intent": "events"
+ },
+ {
+  "text": "when is the freshers party",
+  "intent": "events"
+ },
+ {
+  "text": "when is the sports meet",
+  "intent": "events"
+ },
+ {
+  "text": "when is the tech fest",
+  "intent": "events"
+ },
+ {
+  "text": "which fessts are held in a year",
+  "intent": "events"
+ },
+ {
+  "text": "which fests are held in a year",
+  "intent": "events"
+ },
+ {
+  "text": "which fests happen in the university",
+  "intent": "events"
+ },
+ {
+  "text": "I'm leaving now",
+  "intent": "goodbye"
+ },
+ {
+  "text": "bye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "bye bye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "catch you later",
+  "intent": "goodbye"
+ },
+ {
+  "text": "cya",
+  "intent": "goodbye"
+ },
+ {
+  "text": "end",
+  "intent": "goodbye"
+ },
+ {
+  "text": "good bye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "good night",
+  "intent": "goodbye"
+ },
+ {
+  "text": "goodbye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "have a nice day",
+  "intent": "goodbye"
+ },
+ {
+  "text": "i'm done, bye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "ok bye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "see you",
+  "intent": "goodbye"
+ },
+ {
+  "text": "see you later",
+  "intent": "goodbye"
+ },
+ {
+  "text": "stop",
+  "intent": "goodbye"
+ },
+ {
+  "text": "take care",
+  "intent": "goodbye"
+ },
+ {
+  "text": "talk to you later",
+  "intent": "goodbye"
+ },
+ {
+  "text": "thank you, that is all",
+  "intent": "goodbye"
+ },
+ {
+  "text": "thanks, bye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "that's all, bye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "ttyl",
+  "intent": "goodbye"
+ },
+ {
+  "text": "good afternoon",
+  "intent": "greet"
+ },
+ {
+  "text": "good day",
+  "intent": "greet"
+ },
+ {
+  "text": "good evening",
+  "intent": "greet"
+ },
+ {
+  "text": "good morning",
+  "intent": "greet"
+ },
+ {
+  "text": "greetings",
+  "intent": "greet"
+ },
+ {
+  "text": "hello",
+  "intent": "greet"
+ },
+ {
+  "text": "hello jack",
+  "intent": "greet"
+ },
+ {
+  "text": "hello there",
+  "intent": "greet"
+ },
+ {
+  "text": "hey",
+  "intent": "greet"
+ },
+ {
+  "text": "hey buddy",
+  "intent": "greet"
+ },
+ {
+  "text": "hey jack",
+  "intent": "greet"
+ },
+ {
+  "text": "hey there",
+  "intent": "greet"
+ },
+ {
+  "text": "heya",
+  "intent": "greet"
+ },
+ {
+  "text": "hi",
+  "intent": "greet"
+ },
+ {
+  "text": "hi jack",
+  "intent": "greet"
+ },
+ {
+  "text": "hi there",
+  "intent": "greet"
+ },
+ {
+  "text": "hii",
+  "intent": "greet"
+ },
+ {
+  "text": "hiii",
+  "intent": "greet"
+ },
+ {
+  "text": "hola",
+  "intent": "greet"
+ },
+ {
+  "text": "howdy",
+  "intent": "greet"
+ },
+ {
+  "text": "namaste",
+  "intent": "greet"
+ },
+ {
+  "text": "sup",
+  "intent": "greet"
+ },
+ {
+  "text": "yo",
+  "intent": "greet"
+ },
+ {
+  "text": "all good with you",
+  "intent": "health"
+ },
+ {
+  "text": "are you fine",
+  "intent": "health"
+ },
+ {
+  "text": "hope you are well",
+  "intent": "health"
+ },
+ {
+  "text": "how are you",
+  "intent": "health"
+ },
+ {
+  "text": "how are you doing",
+  "intent": "health"
+ },
+ {
+  "text": "how are you today",
+  "intent": "health"
+ },
+ {
+  "text": "how are you?",
+  "intent": "health"
+ },
+ {
+  "text": "how do you do",
+  "intent": "health"
+ },
+ {
+  "text": "how have you been",
+  "intent": "health"
+ },
+ {
+  "text": "how is everything",
+  "intent": "health"
+ },
+ {
+  "text": "how is your day",
+  "intent": "health"
+ },
+ {
+  "text": "how's it going",
+  "intent": "health"
+ },
+ {
+  "text": "wassup?",
+  "intent": "health"
+ },
+ {
+  "text": "what's up",
+  "intent": "health"
+ },
+ {
+  "text": "you doiing good",
+  "intent": "health"
+ },
+ {
+  "text": "you doing good",
+  "intent": "health"
+ },
+ {
+  "text": "I need help",
+  "intent": "help"
+ },
+ {
+  "text": "can you help me",
+  "intent": "help"
+ },
+ {
+  "text": "help",
+  "intent": "help"
+ },
+ {
+  "text": "how can you help me",
+  "intent": "help"
+ },
+ {
+  "text": "how does this work",
+  "intent": "help"
+ },
+ {
+  "text": "menu",
+  "intent": "help"
+ },
+ {
+  "text": "options please",
+  "intent": "help"
+ },
+ {
+  "text": "show me the options",
+  "intent": "help"
+ },
+ {
+  "text": "show me what you can answer",
+  "intent": "help"
+ },
+ {
+  "text": "what are your features",
+  "intent": "help"
+ },
+ {
+  "text": "what can I ask you",
+  "intent": "help"
+ },
+ {
+  "text": "what can you do",
+  "intent": "help"
+ },
+ {
+  "text": "what can you help me with",
+  "intent": "help"
+ },
+ {
+  "text": "what do you know",
+  "intent": "help"
+ },
+ {
+  "text": "what questions can I ask",
+  "intent": "help"
+ },
+ {
+  "text": "what quetions can I ask",
+  "intent": "help"
+ },
+ {
+  "text": "accommodation for students",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "are the rooms ac",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "can first year students stay in the hostel",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "do you have a hostel",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "do you have a hosttel",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "does the hostel have wifi",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hosstel for boys",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel accommodation for outstation students",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel admission",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel charges per year",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel details",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel facilities",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel facilities enti",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel fees",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel fees entha",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel fees etha",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel for boys",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel for girls",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel gurinchi cheppu",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel ke bare mein batao",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel rent",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel room types",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hostel security",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "hotsel gurinchi cheppu",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "how many students share a room",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "how much is the hostel fee",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "how to apply for hostel",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "how to apply for hostl",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "is hostel available",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "is laundry available in hostel",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "is there a gym in the hostel",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "is there a medical room in hostel",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "is there a separate hostel for girls",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "is there a separate hosttel for girls",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "single or shared rooms",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "tell me about the hostel",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "what facilities are there in the hostel",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "what is the room rent",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "where can I stay",
+  "intent": "hostel_info"
+ },
+ {
+  "text": "boys hostel timinggs",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "boys hostel timings",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "can I come back late to the hostel",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "can I come back late to the hstel",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "can parents visit the hostel",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "curfew timing for gils",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "curfew timing for girls",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "girls hostel timings",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "hostel closing time",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "hostel entry time",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "hostel eppudu close avutundi",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "hostel gate timings",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "hostel in time",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "hostel ke timings kya hain",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "hostel lo timings enti",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "hostel out time",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "hostel timings enti",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "hostel visitor timings",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "is the hostel gate open at night",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "is the hostel gate open at nihgt",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "late entry in hostel",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "visiting hours in hostel",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "weekend hostel timings",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "what are the hostel timings",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "what is the curfew",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "what is the in time",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "what is the last entry time",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "what time does the hostel close",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "what time does the hostel clse",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "when are visitors allowed in the hostel",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "when do I have to return to the hostel",
+  "intent": "hostel_timings"
+ },
+ {
+  "text": "BPHARM fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "BTECH IT course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "EEE fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "MBA course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "MECH course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "MECH fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annnual fee for cse",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annnual fee for msc comp sci",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for BPHARM",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for MCOM",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for artificial intelligence and data science",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for bachelor of pharmacy",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for btech aids",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for btech computer science",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for cse",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for master of business administration",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for mba",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for mcom",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for mcs",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "annual fee for msc comp sci",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "bachelor of computer applications fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "bachelor of pharmacy fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "bca fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "btech ece course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "btech eee course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "btech eee couse fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "btech eee fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "btech it fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "electrical and electronics course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "electronics communication coures fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "electronics communication course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee strcture of BTECH IT",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structre of MBA",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structre of cse",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of BBA",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of BCOM",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of BTECH IT",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of MBA",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of artificial intelligence",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of bachelor of business administration",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of bcom",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of btech ai ds",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of btech it",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of computer science engineering",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of cse",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee structure of mba",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee strucure of mba",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "fee sturcture of BBA",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is AIDS",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is BCS",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is bachelor of business administration",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is bachelor of computer science",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is bachelor of pharmacy",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is bba",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is bpharm",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is btech ai & ds",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is btech civil",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is civil engineering",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is computer science and engineering",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expensive is computer science engineering",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how expenssive is btech ai & ds",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for CIVIL",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for MCA",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for bachelor of computer applications",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for bca",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for civil engineering",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for ece",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for electronics and communication",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for master of business administration",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for mba",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for mca",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for mech",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much do I have to pay for mechanical",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for BBA",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for BCOM",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for BCS",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for MCS",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for bachelor of commerce",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for bba",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for bsc comp sci",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for btech ece",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for btech it",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for electronics and communication engineering",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for information technology",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "how much is the fee for mcs",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "information technology course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "information technology fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "law fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "llb fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "master of commerce course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "mba course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "mcom course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "mcom couse fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "mech course fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "mech couurse fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "mech fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of BBA course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of BTECH IT course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of MCOM course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of MCOM couse",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of artificial intelligence and data science course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of artificial intelligence and data science curse",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of bachelor of commerce course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of bachelor of computer applications course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of bba coourse",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of bba course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of bca course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of bcom course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of btech ai & ds course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of information technology course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "price of mcom course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "prie of BTECH IT course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "prie of bcom course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "priice of BBA course",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of EEE",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of MCOM",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of MCS",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of bachelor of commerce",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of bcom",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of btech civil",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of btech mechanical",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of civil engineering",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of electrical and electronics",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of mcom",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of mcs",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "tell me the fees of mechanical",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for BBA",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for LLB",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for bachelor of business administration",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for bachelor of commerce",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for bachelor of laws",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for bachelor of pharmacy",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for bcom",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for bpharm",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for civil",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for civil engineering",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for mechanical",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what are the fees for mechanical engineering",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is fees of bba",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is fees of bcom",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is fees of bcs",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is fees of bsc comp sci",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is fees of mba",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is fees of mcom",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of BBA",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of BCOM",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of LLB",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of bachelor of business administration",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of bachelor of commerce",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of bachelor of computer applications",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of bachelor of laws",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of bca",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of btech computer science",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of computer science and engineering",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of electronics and communication",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the cost of electronics communication",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the fees of mcs",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the fees of msc comp sci",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tition fee for BCS",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuiition fee for bachelor of pharmacy",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for BCA",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for BCS",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for EEE",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for bachelor of computer applications",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for bachelor of pharmacy",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for bsc cs",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for ece",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for electrical and electronics",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for electronics and communication",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for master of computer applications",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for mca",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuition fee for pharmacy",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tuittion fee for pharmacy",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tutiion fee for electrical and electronics",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what is the tutiion fee for mca",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will BCA cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will BCS cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will EEE cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will MCS cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will bachelor of computer science cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will bachelor of laws cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will bachelor of pharmacy cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will bca cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will bpharm cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will electrical and electronics engineering cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will law cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "what will master of computer science cost me",
+  "intent": "inform_fees"
+ },
+ {
+  "text": "BCA placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "BPHARM placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "EEE placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "LLB placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "MCS placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "bca placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "btech it placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "btech it pllacements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campsu recruitment for civil",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recritment for artificial intelligence and data science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for CIVIL",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for MCOM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for ai and ds",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for artificial intelligence and data science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for btech computer science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for civil",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for computer science and engineering",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for electrical and electronics engineering",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for master of commerce",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for master of computer applications",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitment for mca",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "campus recruitmment for eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "capus recruitment for MCOM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you have campus placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you proivde placement for bachelor of commerce",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for BBA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for BCA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for CIVIL",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for MCA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for bachelor of commerce",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for bachelor of computer applications",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for bba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for bcom",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for civil engineering",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for ece",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for electronics and communication",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placement for master of computer applications",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provide placemetn for ece",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "do you provied placement for MCA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "electrical and electronics placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the palcements for AIDS",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placemeents for bpharm",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for AIDS",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for ai and ds",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for bpharm",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for btech eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for computer science and engineering",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for cse",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for electrical and electronics",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for master of commerce",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for master of computer science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for mcom",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for msc comp sci",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements for pharmacy",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements of bba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements of mba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how are the placements of msc comp sci",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many BTECH IT students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many CIVIL students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many bcs students get placd",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many bcs students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many bsc comp sci students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many btech civil students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many btech computer science students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many btech it students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many computer science and engineering students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many electrical and electronics engineering students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many electrical and electronics students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many mech students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "how many mechanical engineering students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "information technology placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is plaacement good in bba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in BTECH IT",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in ECE",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in EEE",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in bachelor of business administration",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in bachelor of commerce",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in bachelor of laws",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in bba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in bcom",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in electronics and communication",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in information technology",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placement good in llb",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "is placemnt good in BTECH IT",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "llb placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "msc comp science placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "pharmacy placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "plaacement percentage for btech eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for BBA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for LLB",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for MECH",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for bba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for btech civil",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for btech eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for btech mech",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for civil engineering",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for electrical and electronics",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for law",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for master of business administration",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placement percentage for mba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placements of bcom",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placements of bcs",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placements of mcom",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placements of mcs",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "placmeents of mcom",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "plcaements of mcs",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me abotu placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in MBA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in MCOM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in artificial intelligence",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in artificial intelligence and data science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in bcs",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in bsc computer science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in btech computer science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in btech eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in cse",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in master of commerce",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me about placements in mba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me abuot placements in bcs",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "tell me abut placements in cse",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the paackage for btech it",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the packaage for bachelor of pharmacy",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for BCA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for BCOM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for BPHARM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for MCA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for bachelor of business administration",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for bachelor of computer applications",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for bachelor of pharmacy",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for bba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for bcom",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for btech it",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for information technology",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the package for mca",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the pcakage for BPHARM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement rceord of bachelor of computer applications",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of BCA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of MCOM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of ai ds",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of bachelor of computer applications",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of btech aids",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of btech civil",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of civil engineering",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of electrical and electronics",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of master of commerce",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of master of computer applications",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what is the placement record of mca",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get afteer BPHARM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get afteer bba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after BPHARM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after MBA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after bachelor of business administration",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after bba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after btech eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after master of computer applications",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after mba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after mca",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after msc comp sci",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after msc comp science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what jobs can I get after pharmacy",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "what percentage of students get placed",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies come for recruitment",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire BBA students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire artificial intelligence and data science students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire bachelor of business administration students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire bcs students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire bsc cs students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire btech aids students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire btech mech students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire law students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire llb students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire mcs students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire mechanical students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies hire msc comp science students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for BBA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for MBA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for MCOM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for ai & ds",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for aids",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for bachelor of business administration",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for ece",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for electronics and communication engineering",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for master of computer science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for mba",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for mcom",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companies visit for msc cs",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which companis hire bsc cs students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "which compnies hire mechanical students",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "whih companies visit for BBA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "whihc companies come for recruitment",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruietrs for bachelor of commerce",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiiters for btech eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiiters for msc comp science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for BCOM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for BPHARM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for MBA",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for MCOM",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for bachelor of commerce",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for btech eee",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for electrical and electronics engineering",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for master of business administration",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for mcom",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for msc comp sci",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for msc comp science",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are the recruiters for pharmacy",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "who are your recruiters",
+  "intent": "inform_placements"
+ },
+ {
+  "text": "are you a bot",
+  "intent": "intro"
+ },
+ {
+  "text": "are you a robot",
+  "intent": "intro"
+ },
+ {
+  "text": "are you huan",
+  "intent": "intro"
+ },
+ {
+  "text": "are you human",
+  "intent": "intro"
+ },
+ {
+  "text": "introduce yourself",
+  "intent": "intro"
+ },
+ {
+  "text": "tell me abbout yourself",
+  "intent": "intro"
+ },
+ {
+  "text": "tell me about yourself",
+  "intent": "intro"
+ },
+ {
+  "text": "tell me something abbout you",
+  "intent": "intro"
+ },
+ {
+  "text": "tell me something about you",
+  "intent": "intro"
+ },
+ {
+  "text": "what are you",
+  "intent": "intro"
+ },
+ {
+  "text": "what can you do for me?",
+  "intent": "intro"
+ },
+ {
+  "text": "what do you do?",
+  "intent": "intro"
+ },
+ {
+  "text": "what is your name",
+  "intent": "intro"
+ },
+ {
+  "text": "what should I call you",
+  "intent": "intro"
+ },
+ {
+  "text": "who am I talking to",
+  "intent": "intro"
+ },
+ {
+  "text": "who are you",
+  "intent": "intro"
+ },
+ {
+  "text": "who built you",
+  "intent": "intro"
+ },
+ {
+  "text": "who creatde you",
+  "intent": "intro"
+ },
+ {
+  "text": "who created you",
+  "intent": "intro"
+ },
+ {
+  "text": "who developed you",
+  "intent": "intro"
+ },
+ {
+  "text": "who deveolped you",
+  "intent": "intro"
+ },
+ {
+  "text": "who is jack",
+  "intent": "intro"
+ },
+ {
+  "text": "who made you",
+  "intent": "intro"
+ },
+ {
+  "text": "all courses please",
+  "intent": "list_courses"
+ },
+ {
+  "text": "are there any postgraduate courses",
+  "intent": "list_courses"
+ },
+ {
+  "text": "available branches in btech",
+  "intent": "list_courses"
+ },
+ {
+  "text": "courses offered",
+  "intent": "list_courses"
+ },
+ {
+  "text": "do you have btech",
+  "intent": "list_courses"
+ },
+ {
+  "text": "em courses unnayi",
+  "intent": "list_courses"
+ },
+ {
+  "text": "enni branches unnayi",
+  "intent": "list_courses"
+ },
+ {
+  "text": "enni branchhes unnayi",
+  "intent": "list_courses"
+ },
+ {
+  "text": "how many brancehs are there in the university",
+  "intent": "list_courses"
+ },
+ {
+  "text": "how many branches are there in the university",
+  "intent": "list_courses"
+ },
+ {
+  "text": "how many courses are theere",
+  "intent": "list_courses"
+ },
+ {
+  "text": "how many courses are there",
+  "intent": "list_courses"
+ },
+ {
+  "text": "kaun kaun se courses hain",
+  "intent": "list_courses"
+ },
+ {
+  "text": "kitne branches hain",
+  "intent": "list_courses"
+ },
+ {
+  "text": "list all branches",
+  "intent": "list_courses"
+ },
+ {
+  "text": "list of courses",
+  "intent": "list_courses"
+ },
+ {
+  "text": "show all branches",
+  "intent": "list_courses"
+ },
+ {
+  "text": "show all programs",
+  "intent": "list_courses"
+ },
+ {
+  "text": "show me all courses",
+  "intent": "list_courses"
+ },
+ {
+  "text": "tell me about all the departments",
+  "intent": "list_courses"
+ },
+ {
+  "text": "tell me the courses available",
+  "intent": "list_courses"
+ },
+ {
+  "text": "university lo em branches unnayi",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what are all the branches in engineering",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what are the departments",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what are the schools in the university",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what are the shcools in the university",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what can I study here",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what courses do you offer",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what degrees can I study here",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what programs does the university have",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what streams are availabel",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what streams are available",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what undergradate programs are there",
+  "intent": "list_courses"
+ },
+ {
+  "text": "what undergraduate programs are there",
+  "intent": "list_courses"
+ },
+ {
+  "text": "whch engineering branches do you have",
+  "intent": "list_courses"
+ },
+ {
+  "text": "which branches are available",
+  "intent": "list_courses"
+ },
+ {
+  "text": "which courses can I join after 12th",
+  "intent": "list_courses"
+ },
+ {
+  "text": "which engineering branches do you have",
+  "intent": "list_courses"
+ },
+ {
+  "text": "which faculties are there",
+  "intent": "list_courses"
+ },
+ {
+  "text": "which programs are available",
+  "intent": "list_courses"
+ },
+ {
+  "text": "breakfast time",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "breakfast timings in hostel",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "cafeteria timings",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "canteen timings",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "dinner time",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "evening snacks time",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "evening snacsk time",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "food eppudu pedatharu",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "food timings",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "is non veg avaailable in mess",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "is non veg available in mess",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "is there a sunday brunch",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "lunch time in mess",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "mess hours",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "mess ka time kya hai",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "mess lo food timings enti",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "mess menu",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "mess timings",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "mess timings enti",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "snacks timings",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "veg and non veg food in mess",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "what are the mess timings",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "what food is served",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "what is the food timing",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "what time does the mess open",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "what time is dinner served",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "what time is lunch",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "when can I eat in the mess",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "when does the mess cloose",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "when does the mess close",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "when is breakfast",
+  "intent": "mess_timings"
+ },
+ {
+  "text": "BTECH IT admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "CSE admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "CSE admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to aplpy for btech aids",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to aply for mcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for AIDS",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for BPHARM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for EEE",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for MCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for btech aids",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for btech computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for btech mechanical",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for computer science and engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for electrical and electronics",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for mcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for mechanical engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to apply for pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to appply for computer science and engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to appyl for EEE",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join BBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join MCA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join MCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join ai & ds",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join ai ds",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join bachelor of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join bachelor of pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join bpharm",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join civil engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join master of computer applications",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to join mcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I want to take admission",
+  "intent": "new_admission"
+ },
+ {
+  "text": "LLB admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "MBA admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "MCA admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "adimssion details ece",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admision details MCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admision open for master of computer applications",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admissin open for MCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admissino details BBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for BCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for BPHARM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for BTECH IT",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for bachelor of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for bachelor of computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for bachelor of pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for bba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for bcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for bcs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for btech eee",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for btech it",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission criteria for eee",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission critteria for bcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details BBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details BPHARM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details MCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details bachelor of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details btech computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details btech ece",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details computer science engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details ece",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details electrical and electronics",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details electrical and electronics engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details mcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission details pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission in bba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission in bcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission in bcs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission in mba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission in mcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission in mcs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for BTECH IT",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for MCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for ai & ds",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for ai and ds",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for bsc comp sci",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for bsc cs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for btech civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for btech it",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for master of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for master of computer applications",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admission open for mca",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admissioon details electrical and electronics engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admisssion open for bsc cs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admmission open for BTECH IT",
+  "intent": "new_admission"
+ },
+ {
+  "text": "admsision details computer science engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "ai ds admissiions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "ai ds admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "amission open for ai & ds",
+  "intent": "new_admission"
+ },
+ {
+  "text": "artificial intelligence admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "bachelor of commerce admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "bcom admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "bsc comp sci admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "bsc computer science admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "btech cse admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "btech cse admssions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "btech ece admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "btech ece admission proess",
+  "intent": "new_admission"
+ },
+ {
+  "text": "btech eee admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "btech eee admmission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "btech mechanical admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into BCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into BCS",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into EEE",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into LLB",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into MBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into MCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into bachelor of laws",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into bcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into bcs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into btech eee",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into master of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "can I get into mba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "cse admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "electrical and electronics engineering admission porcess",
+  "intent": "new_admission"
+ },
+ {
+  "text": "electrical and electronics engineering admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "electronics and communication admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for AIDS",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for MECH",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for bcs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for bsc computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for btech aids",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for btech it",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for computer science and engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for cse",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for information technology",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for master of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for mcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibility for mechanical",
+  "intent": "new_admission"
+ },
+ {
+  "text": "eligibiliyt for master of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selceted for MECH",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selectd for pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for CIVIL",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for LLB",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for MCA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for MCS",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for MECH",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for bpharm",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for btech civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for btech mech",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for llb",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for mca",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for msc cs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selected for pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students selecteed for mca",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are students seleected",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are the placements of bsc comp sci",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how are the placments of bsc comp sci",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I applly",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I apply",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take adimssion to bachelor of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admisison to btech civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to BBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to BPHARM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to BTECH IT",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to CIVIL",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to artificial intelligence and data science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to bachelor of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to bsc comp sci",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to bsc cs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to btech aids",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to btech civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to btech it",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admission to pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how can I take admisssion to pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get adission in msc computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in MCS",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in bachelor of laws",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in btech civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in btech it",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in computer science and engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in cse",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in eee",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in electrical and electronics",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in information technology",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in llb",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admission in msc computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admisson in MCS",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I get admisson in civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join BTECH IT",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join CSE",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join LLB",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join MBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join btech eee",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join computer science engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join ece",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join electrical and electronics",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join electronics and communication engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join information technology",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join law",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how do I join mba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for CIVIL",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for LLB",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for MCA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for btech it",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for information technology",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for llb",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for master of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for mba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for mca",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for mcs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "how to apply for msc computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "information technology admission prcess",
+  "intent": "new_admission"
+ },
+ {
+  "text": "information technology admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for BCA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for CSE",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for MECH",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for bachelor of computer applications",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for bachelor of laws",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for bpharm",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for btech mechanical",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for computer science engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for law",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for master of computer applications",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for mca",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrance test for pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "is there an entrane test for BCA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "llb admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "master of computer applications admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "mba admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "mechanical engineering admission process",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for BBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for BCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for LLB",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for MECH",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for ai and ds",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for artificial intelligence",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for bachelor of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for bachelor of pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for bcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for law",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for mechanical",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission given for pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission givne for mechanical",
+  "intent": "new_admission"
+ },
+ {
+  "text": "on what basis is admission gven for artificial intelligence",
+  "intent": "new_admission"
+ },
+ {
+  "text": "placements of mba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "proceduer for admission in bcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admissiion in law",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in BPHARM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in ai & ds",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in artificial intelligence",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in bachelor of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in bachelor of laws",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in bcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in btech eee",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in btech it",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in eee",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in information technology",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in law",
+  "intent": "new_admission"
+ },
+ {
+  "text": "procedure for admission in pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "proceure for admission in pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "prrocedure for admission in btech eee",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me abbout admission in MBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me abbout admission in bcs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me abbout admission in msc cs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me abbout admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in MBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in MCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in MCS",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in bachelor of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in bachelor of computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in bcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in bcs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in btech mech",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in master of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in mba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in mechanical engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admission in msc cs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admissions",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me about admissioon in bcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "tell me abut admission in bachelor of computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requiremennts for law",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for BCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for BPHARM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for LLB",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for MCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for bachelor of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for btech it",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for electrical and electronics",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for electrical and electronics engineering",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for information technology",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for law",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for mcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirements for pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requirementts for bachelor of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what are the eligibility requiremets for BPHARM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the adimssion procedure for btech computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for AIDS",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for BBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for CIVIL",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for MBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for aids",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for bachelor of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for bsc comp sci",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for bsc cs",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for btech computer science",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for civil",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for cse",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission procedure for mba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the admission proceure",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the eligibility",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the pocedure for admission in msc comp sci?",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the procedure for admission in bcs?",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the procedure for admission in bsc comp sci",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the procedure for admission in msc comp sci?",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the procedure for admission?",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection proccess for BPHARM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for BBA",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for BPHARM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for bachelor of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for bachelor of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for bachelor of computer applications",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for bachelor of pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for bca",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for bcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for btech eee",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for eee",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for master of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection process for mba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection processs for bca",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selection proess for bachelor of commerce",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what is the selectioon process for mba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what maarks do I need for bachelor of pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what maarks do I need for mcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what markks do I need for ECE",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for ECE",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for LLB",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for MCOM",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for bachelor of pharmacy",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for bpharm",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for btech mech",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for electronics communication",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for law",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for master of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for mba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for mcom",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what marks do I need for mechanical",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what mars do I need for bpharm",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what mraks do I need for master of business administration",
+  "intent": "new_admission"
+ },
+ {
+  "text": "what's the procedure for admission in in bba",
+  "intent": "new_admission"
+ },
+ {
+  "text": "I love you",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "book a flight for me",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "do you like pizza",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "earth is round you know",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "how do I cook biryani",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "how to lose weight",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "latest football scores",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "order me a pizza",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "play some music",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "recommend me a movie",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "sing a song",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "tell me a joke",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "tell me a story",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "translate this to french",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "translate this to frenhc",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "what is the capital of France",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "what is the price of bitcoin",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "what is the stock marekt doing",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "what is the stock market doing",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "what is the time now",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "what is the weather today",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "what is two plus two",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "what is your favourite colour",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "what is your favourite coolur",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "when is ipl",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "where can I buy a phone",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "who is the prime minister",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "who won the cricket match",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "will you marry me",
+  "intent": "out_of_scope"
+ },
+ {
+  "text": "I want old question papers",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "can I get last year's question paper",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "can I get last year's quuestion paper",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "do you have mock tests",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "download previous question papers",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "entrance exam question paapers",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "entrance exam question papers",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "model question paper please",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "practice papers for entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "previous year papers for entrance exam of mba",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "previous year papers for entranec exam of mba",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "previous year papers of the entrance exam",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "previous year questions papers for entrance exam of of msc comp sci",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "previouus year questions papers for entrance exam of of msc comp sci",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for BBA entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for MCA entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for bachelor of laws entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for bba entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for btech computer science entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for cse entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for llb entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for master of commerce entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for master of computer applications entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for mcom entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for msc comp sci entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papers for msc cs entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "question papesr for cse entrance",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "sample papers for the entrance exam",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "where are the question papers",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "where can I get previous year question papers",
+  "intent": "question_paper_entrance"
+ },
+ {
+  "text": "where to find entrance exam papers",
+  "intent": "question_paper_entrance"
+ }
+]
